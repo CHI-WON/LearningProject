@@ -1,7 +1,9 @@
 // import ethers.js
 // create a main function
 // deploy the FundMe contract
-import { ethers } from "hardhat"
+import { network } from "hardhat";
+
+const { ethers } = await network.connect();
 
 async function main() {
     // create factory
